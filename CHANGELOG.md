@@ -9,6 +9,10 @@ is used for deployments, without the possibility of unexpected container updates
 
 See this project's README for details on how images are tagged for use with different supported JDK versions.
 
+## next - under development
+
+* Rebuilt on the latest upstream `tomcat` images (OS and package updates, no JDK change).
+
 ## 4.2.1 - 2026-11-20
 
 * JDK security fix for [CVE-2026-114938](https://www.openwall.com/lists/oss-security/2026/11/17/31) ("Java4Shell").
