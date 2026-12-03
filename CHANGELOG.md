@@ -9,9 +9,10 @@ is used for deployments, without the possibility of unexpected container updates
 
 See this project's README for details on how images are tagged for use with different supported JDK versions.
 
-## next - under development
+## 4.2.2 - 2026-12-03
 
 * Rebuilt on the latest upstream `tomcat` images (OS and package updates, no JDK change).
+* No Tomcat changes (`10.1.62` and `11.0.29`).
 
 ## 4.2.1 - 2026-11-20
 
