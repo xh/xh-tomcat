@@ -9,6 +9,12 @@ is used for deployments, without the possibility of unexpected container updates
 
 See this project's README for details on how images are tagged for use with different supported JDK versions.
 
+## 4.2.3 - 2026-12-09
+
+* Tomcat `11.0.30` (from `11.0.29`), with a fix for CVE-2026-133325, listed on the
+  [Tomcat 11 security page](https://tomcat.apache.org/security-11.html).
+* No change to Tomcat `10.1.62`. All variants rebuilt on the latest upstream `tomcat` images.
+
 ## 4.2.2 - 2026-12-03
 
 * Rebuilt on the latest upstream `tomcat` images (OS and package updates, no JDK change).
